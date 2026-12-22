@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101928">
+  <meta name="description" content="Marcos is building a new home on the web.">
+  <title>marcos.live · Coming soon</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #101928;
+      color: #fff9ed;
+      font-family: system-ui, sans-serif;
+    }
+    main {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      justify-items: center;
+      align-content: center;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow: hidden;
+      padding: 2rem 1rem 21vh;
+      background:
+        radial-gradient(ellipse at 50% 82%, #ffb770 0, #ee7958 12%, transparent 45%),
+        linear-gradient(#0a1425 5%, #293957 45%, #ab6472 70%, #fba970 82%);
+    }
+    h1 {
+      font: 500 clamp(2.8rem, 14.3vw, 11rem)/1.1 Georgia, serif;
+      letter-spacing: -.065em;
+      margin: 0 0 .15em;
+    }
+    em { font-weight: normal }
+    p {
+      font-size: clamp(.72rem, 1.15vw, .9rem);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .29em;
+      margin: 1rem 0 0 .29em;
+    }
+    /* The sun and sea share a single horizon at 78% of the viewport. */
+    main::before, main::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+    }
+    main::before {
+      bottom: 22%;
+      width: clamp(5rem, 23vmin, 17rem);
+      aspect-ratio: 2 / 1;
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+      background: linear-gradient(#fff6c8, #ffc578);
+      box-shadow: 0 0 6rem #ffc578aa;
+    }
+    main::after {
+      inset: 78% 0 0;
+      background:
+        repeating-linear-gradient(transparent 0 4px, #10192855 5px 7px),
+        radial-gradient(ellipse 14% 100% at 50% 0%, #ffe096 0%, #ff906785 44%, transparent 95%),
+        linear-gradient(#955967, #29334b 46%, #101928);
+    }
+    @media (max-height: 400px) {
+      h1 { font-size: min(20vh, 13vw) }
+      main::before { width: 24vh }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>marcos<em>.live</em></h1>
+    <p>Coming soon</p>
+  </main>
+</body>
+</html>
